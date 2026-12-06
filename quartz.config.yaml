@@ -1,7 +1,7 @@
-# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+extends: default # quartz.config.default.yaml
 configuration:
-  pageTitle: Kirika Vault
-  pageTitleSuffix: ""
+  pageTitle: The Databank
+  pageTitleSuffix: "Kirika.io"
   analytics:
     provider: null
   baseUrl: vault.kirika.io
