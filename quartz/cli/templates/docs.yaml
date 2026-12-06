@@ -3,25 +3,25 @@
 # A documentation site: the default setup with sidebars that scroll away with the page
 # (layout.sidebars: static), so long navigation and tables of contents are never cut off.
 configuration:
-  pageTitle: Quartz 5
-  pageTitleSuffix: ""
+  pageTitle: The Vault
+  pageTitleSuffix: "Kirika.io"
   enableSPA: true
   enablePopovers: true
   analytics:
-    provider: plausible
+    provider: none
   locale: en-US
-  baseUrl: quartz.jzhao.xyz
+  baseUrl: vault.kirika.io
   ignorePatterns:
     - private
     - templates
     - .obsidian
   theme:
-    fontOrigin: googleFonts
+    fontOrigin: system
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
+      header: system-ui
+      body: system-ui
+      code: ui-monospace
     colors:
       lightMode:
         light: "#faf8f8"

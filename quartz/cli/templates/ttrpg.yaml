@@ -1,26 +1,27 @@
 # yaml-language-server: $schema=../../plugins/quartz-plugins.schema.json
 # Template: ttrpg
 # Obsidian-based setup with map plugin and ITS Theme for TTRPG/D&D wikis.
+
 configuration:
-  pageTitle: Quartz 5
-  pageTitleSuffix: ""
+  pageTitle: The Vault
+  pageTitleSuffix: "Kirika.io"
   enableSPA: true
   enablePopovers: true
   analytics:
-    provider: plausible
+    provider: none
   locale: en-US
-  baseUrl: quartz.jzhao.xyz
+  baseUrl: vault.kirika.io
   ignorePatterns:
     - private
     - templates
     - .obsidian
   theme:
-    fontOrigin: googleFonts
+    fontOrigin: system
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
+      header: system-ui
+      body: system-ui
+      code: ui-monospace
     colors:
       lightMode:
         light: "#faf8f8"
