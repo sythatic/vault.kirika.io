@@ -14,7 +14,7 @@ configuration:
     - templates
     - .obsidian
   theme:
-    fontOrigin: system
+    fontOrigin: local
     cdnCaching: true
     typography:
       header: system-ui
