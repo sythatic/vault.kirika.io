@@ -1,6 +1,6 @@
 {
   "name": "vault-kirika-io",
-  "compatibility_date": "2026-12-06",
+  "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public"
   }
