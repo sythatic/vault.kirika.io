@@ -1,18 +1,8 @@
 ---
-title: Welcome to Kirika
+title: Welcome to The Vault
 ---
 
-# Welcome to Kirika
-
-This is a test page for the Quartz site.
-
-## Quick links
-
-- [[about]]
-- [[projects]]
-- [[notes]]
-
-## Features test
+## Quick Start
 
 > [!info]
 > This is an info callout.
@@ -20,19 +10,12 @@ This is a test page for the Quartz site.
 > [!tip]
 > Quartz supports callouts, wikilinks, tags, and more.
 
+## Quick links
+
+- [[about]]
+- [[projects]]
+- [[notes]]
+
 ### Tags
 
 This page is tagged with #test and #quartz.
-
-## Sample content
-
-Here’s a simple list to confirm formatting:
-
-1. First item
-2. Second item
-3. Third item
-
-And a code block:
-
-```js
-console.log("Hello from Quartz");

@@ -1,7 +1,6 @@
 extends: default # quartz.config.default.yaml
 configuration:
-  pageTitle: The Databank
-  pageTitleSuffix: "Kirika.io"
+  pageTitle: Kirika.io
   analytics:
     provider: null
   baseUrl: vault.kirika.io
