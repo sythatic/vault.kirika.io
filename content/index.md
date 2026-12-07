@@ -1,21 +1,15 @@
 ---
-title: Welcome to The Vault
+title: Coming Soon - The Vault
 ---
 
-## Quick Start
+## Getting Started
 
 > [!info]
-> This is an info callout.
+> test
 
 > [!tip]
-> Quartz supports callouts, wikilinks, tags, and more.
+> test
 
 ## Quick links
 
-- [[about]]
-- [[projects]]
-- [[notes]]
-
-### Tags
-
-This page is tagged with #test and #quartz.
+- [[null]]

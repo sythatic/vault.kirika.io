@@ -3,4 +3,4 @@ configuration:
   pageTitle: Kirika.io
   analytics:
     provider: null
-  baseUrl: vault.kirika.io
+  baseUrl: kirika.io
